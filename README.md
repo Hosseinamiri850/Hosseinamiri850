@@ -1,77 +1,54 @@
-<h1 align="center">Hi, I'm Hossein 👋</h1>
-<h3 align="center">C++ Developer | Qt & Wt Specialist | Network & Linux Enthusiast</h3>
+# 👋 سلام! من [نام شما] هستم
+
+### 🧑‍💻 **توسعه‌دهنده C++ | علاقه‌مند به امنیت، شبکه و سیستم‌های کاربردی**
+
+لیسانس علوم کامپیوتر | ۶ ماه تجربه عملی در توسعه نرم‌افزار با **C++**  
+در حال یادگیری عمیق‌تر **CCNA، VMware و امنیت برنامه‌های تحت وب**
 
 ---
 
-## 🚀 About Me
-Passionate C++ developer with hands-on experience in **Qt**, **Wt**, and **PostgreSQL**.  
-Interested in **Linux**, **Networking (CCNA)**, **DevOps**, **Virtualization**, and **Infrastructure**.
+## 🛠️ مهارت‌های کلیدی
 
-I love solving complex problems, learning new tools quickly, and building efficient, real-world software.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Programming
-- **C++ (Advanced)** — Qt, Wt  
-- Python (Beginner)  
-- Arduino (Beginner)
-
-### 🧩 Backend & Infrastructure
-- PostgreSQL (Medium)  
-- Linux (Medium)  
-- Git (Medium)  
-- Networking → Network+, CCNA (Learning)  
-- VMware ESXi & vSphere (Learning)  
-- VoIP (Learning)  
-- Server & Storage (Learning)
-
-### 🎨 Creative Tools
-- Photoshop (Advanced)  
-- Premiere (Advanced)  
-- After Effects (Medium)
+- **زبان‌ها**: `C++` (پیشرفته) → `Python` → `Arduino`
+- **فریم‌ورک‌ها**: `Qt` • `Wt` • `STL` • `Boost`
+- **امنیت**: ماسک‌کردن پارامترهای حساس (مثل `pass`, `token`) در URL و بدنه درخواست
+- **شبکه**: `CCNA (در حال یادگیری)` • `Network+` • `BGP با FRR` • `VyOS` • `VoIP`
+- **سیستم‌ها**: `Linux` • `Windows` • `VMware ESXi` • `Git`
+- **پایگاه داده**: `PostgreSQL`
+- **گرافیک/مدیا**: `Photoshop` (پیشرفته) • `Premiere Pro` • `After Effects`
 
 ---
 
-## 📌 Featured Projects
+## 🌱 در حال یادگیری
 
-### 🔹 **WAF Management Panel (C++ / Qt / Wt)**
-Fully functional admin panel for an enterprise Web Application Firewall using Qt & Wt + PostgreSQL.
-
-### 🔹 **Instagram Downloader Telegram Bot**
-Built with Python (Instaloader + Requests).  
-Downloads media temporarily and sends it to Telegram automatically.
-
-### 🔹 **Compiler Project – Lexer & Parser**
-Mathematical expression analyzer written in C++ without using STL vector.  
-Includes lexer, recursive-descent parser, and grammar validation.
-
-### 🔹 **Arduino + LCD Projects**
-Simple embedded system interfaces done in Proteus + Arduino.
+- CompTIA **A+** و **Server+**
+- مبانی **ذخیره‌سازی** و **سرورهای سازمانی**
+- اتوماسیون با **Python** برای تست امنیت و شبکه
+- توسعه‌ی **سیستم‌های embedded** با **Arduino**
 
 ---
 
-## 🔧 Tools I Use
-<div>
-  <img src="https://skillicons.dev/icons?i=cpp,qt,linux,git,postgres,python,docker,github,vscode" />
-</div>
+## 💡 پروژه‌های منتخب
+
+- 🔒 **URL Param Masker** – اسکریپت/ابزار برای شناسایی و ماسک‌کردن خودکار پارامترهای حساس در درخواست‌های HTTP  
+- 📡 **BGP Lab with FRR** – شبیه‌سازی مسیریابی پیشرفته با VyOS و FRR روی ماشین‌های مجازی  
+- 🖥️ **Qt Desktop Manager** – برنامه مدیریت داده با رابط گرافیکی پیشرفته و ذخیره‌سازی امن
+
+> 🔗 [لینک به یکی از پروژه‌های گیت‌هاب (اختیاری)](https://github.com/your-username)
 
 ---
 
-## 📈 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight" height="160" />
-</div>
+## 📬 ارتباط با من
+
+- 📧 ایمیل: your.email@example.com  
+- 💼 [LinkedIn](https://linkedin.com/in/your-profile)  
+- 🖥️ [وبلاگ/پورتفولیو (اگر داری)](https://yourwebsite.com)
 
 ---
 
-## 📫 Contact Me
-- **Email:** your-email@example.com  
-- **LinkedIn:** linkedin.com/in/USERNAME  
-- **Telegram:** @yourID  
+## 📊 آمار گیت‌هاب
 
----
+![آمار گیت‌هاب](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical&locale=fa)
+![زبان‌های پرکاربرد](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=radical&locale=fa)
 
-⭐ *If you like my work, feel free to star the repositories or follow me!*
+> ⚡ **«کد دقیق، سیستم‌های امن، و یادگیری بی‌پایان»**
